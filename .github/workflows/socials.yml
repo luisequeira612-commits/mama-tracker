@@ -1,0 +1,56 @@
+name: Update social follower counts
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+      timezone: "Asia/Seoul"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "config.json"
+      - "scripts/update_socials.py"
+      - "tests/**"
+      - ".github/workflows/socials.yml"
+      - "docs/index.html"
+      - "README.md"
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Test tracker
+        run: python -m unittest discover -s tests -v
+
+  update:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Update public social stats
+        run: python scripts/update_socials.py
+      - name: Commit social snapshots
+        run: |
+          if git diff --quiet -- docs/social_stats.json data/social_history.json; then
+            echo "No social stats changes."
+            exit 0
+          fi
+          git config user.name "views-bot"
+          git config user.email "views-bot@users.noreply.github.com"
+          git add docs/social_stats.json data/social_history.json
+          git commit -m "chore: update social follower counts"
+          git push
