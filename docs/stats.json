@@ -1,27 +1,98 @@
 {
-  "demo": true,
+  "demo": false,
   "group": "YG NEXT MONSTER",
   "channel_url": "https://www.youtube.com/@YG_NEXTMONSTER",
-  "updated_kst_text": "Esperando la primera actualización",
+  "updated": "2026-11-29T20:34:53.997073Z",
+  "updated_kst_text": "30 Nov 2026 · 05:34 KST",
   "channel": {
     "id": "UCoIxDbJxrYmARUNxHRsZuYw",
     "title": "YG NEXT MONSTER",
-    "subscribers": null,
-    "total_views": null,
-    "video_count": null,
+    "subscribers": 428000,
+    "total_views": 110842502,
+    "video_count": 5,
     "hidden_subscribers": false
   },
-  "videos": [],
-  "total_video_views": null,
+  "videos": [
+    {
+      "id": "s_R_ULZaYpk",
+      "title": "YG NEXT MONSTER | KAYCI - ‘When We Were Young’",
+      "published_at": "2026-04-30T03:00:00Z",
+      "views": 26909364,
+      "thumbnail": "https://i.ytimg.com/vi/s_R_ULZaYpk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=s_R_ULZaYpk",
+      "views_gained_last_hour": null
+    },
+    {
+      "id": "2s_0njK7HZk",
+      "title": "YG NEXT MONSTER | CHANYA - 'the grudge'",
+      "published_at": "2025-06-15T15:00:09Z",
+      "views": 25629522,
+      "thumbnail": "https://i.ytimg.com/vi/2s_0njK7HZk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2s_0njK7HZk",
+      "views_gained_last_hour": null
+    },
+    {
+      "id": "yejwKiuZMpA",
+      "title": "YG NEXT MONSTER | EVELLI - ‘Nosebleeds’",
+      "published_at": "2025-05-27T15:00:08Z",
+      "views": 23806926,
+      "thumbnail": "https://i.ytimg.com/vi/yejwKiuZMpA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yejwKiuZMpA",
+      "views_gained_last_hour": null
+    },
+    {
+      "id": "ilwHit2aO0A",
+      "title": "YG NEXT MONSTER | EVELLI & CHANYA Dance Performance",
+      "published_at": "2025-06-20T15:00:07Z",
+      "views": 22362494,
+      "thumbnail": "https://i.ytimg.com/vi/ilwHit2aO0A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ilwHit2aO0A",
+      "views_gained_last_hour": null
+    },
+    {
+      "id": "JPdV4h4Ig3A",
+      "title": "YG NEXT MONSTER | EVELLI Dance Performance",
+      "published_at": "2025-06-10T15:00:05Z",
+      "views": 12148360,
+      "thumbnail": "https://i.ytimg.com/vi/JPdV4h4Ig3A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JPdV4h4Ig3A",
+      "views_gained_last_hour": null
+    }
+  ],
+  "total_video_views": 110856666,
   "views_gained_last_hour": null,
   "subscribers_gained_last_day": null,
   "growth_available": false,
   "socials": [
-    {"name": "Instagram", "url": "https://www.instagram.com/ygnextmonster_official/", "handle": "@ygnextmonster_official"},
-    {"name": "X", "url": "https://x.com/YG_NEXTMONSTER_", "handle": "@YG_NEXTMONSTER_"},
-    {"name": "TikTok", "url": "https://www.tiktok.com/@yg_nextmonster_tiktok", "handle": "@yg_nextmonster_tiktok"},
-    {"name": "Facebook", "url": "https://www.facebook.com/ygnextmonsterofficial", "handle": "YG NEXT MONSTER"},
-    {"name": "Weibo", "url": "https://weibo.com/u/8000745815", "handle": "YG_NEXTMONSTER"},
-    {"name": "Bilibili", "url": "https://space.bilibili.com/3546904969350041", "handle": "YG NEXT MONSTER"}
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/ygnextmonster_official/",
+      "handle": "@ygnextmonster_official"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/YG_NEXTMONSTER_",
+      "handle": "@YG_NEXTMONSTER_"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@yg_nextmonster_tiktok",
+      "handle": "@yg_nextmonster_tiktok"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/ygnextmonsterofficial",
+      "handle": "YG NEXT MONSTER"
+    },
+    {
+      "name": "Weibo",
+      "url": "https://weibo.com/u/8000745815",
+      "handle": "YG_NEXTMONSTER"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://space.bilibili.com/3546904969350041",
+      "handle": "YG NEXT MONSTER"
+    }
   ]
 }
