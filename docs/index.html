@@ -115,7 +115,7 @@
       followers.textContent = metric.followers == null ? "—" : fmt(metric.followers);
       const growth = document.createElement("span");
       growth.className = "social-growth";
-      growth.textContent = metric.followers_gained_since_previous == null ? "CAMBIO DIARIO · PENDIENTE" : signed(metric.followers_gained_since_previous, "EN 24 H");
+      growth.textContent = metric.followers_gained_since_previous == null ? "CAMBIO DESDE CAPTURA · PENDIENTE" : signed(metric.followers_gained_since_previous, "DESDE ÚLTIMA CAPTURA");
       const status = document.createElement("span");
       status.className = "social-status";
       status.textContent = metric.status === "ok" ? "DATO VERIFICADO" : metric.status === "stale" ? "ÚLTIMO DATO VÁLIDO" : metric.status === "permission_required" ? "REQUIERE PERMISOS" : "FUENTE NO DISPONIBLE";
