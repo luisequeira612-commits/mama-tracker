@@ -107,10 +107,15 @@ def parse_profile_html(html):
         found = []
         walk_json(data, found)
         candidates.extend(found)
-    # Also inspect common publicly embedded state objects, without executing JavaScript.
-    for match in re.finditer(r"(?:window\.)?(?:__NEXT_DATA__|SIGI_STATE|__UNIVERSAL_DATA_FOR_REHYDRATION__|ytInitialData)\s*=\s*(\{.*?\})\s*;?\s*</script>", html, re.I | re.S):
+    # Inspect common publicly embedded state objects without executing JavaScript.
+    state_pattern = re.compile(
+        r"(?:window\\.)?(?:__NEXT_DATA__|SIGI_STATE|__UNIVERSAL_DATA_FOR_REHYDRATION__|ytInitialData)\\s*=\\s*",
+        re.I,
+    )
+    decoder = json.JSONDecoder()
+    for match in state_pattern.finditer(html):
         try:
-            data = json.loads(match.group(1))
+            data, _ = decoder.raw_decode(html[match.end():])
         except (ValueError, TypeError):
             continue
         found = []
