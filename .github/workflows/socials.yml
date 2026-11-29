@@ -5,11 +5,6 @@ on:
     - cron: "0 0 * * *"
       timezone: "Asia/Seoul"
   workflow_dispatch:
-  push:
-    branches: [feat/daily-social-followers]
-    paths:
-      - "scripts/update_socials.py"
-      - ".github/workflows/socials.yml"
   pull_request:
     paths:
       - "config.json"
