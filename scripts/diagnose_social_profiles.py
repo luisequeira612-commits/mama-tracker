@@ -109,7 +109,7 @@ def parse_profile_html(html):
         candidates.extend(found)
     # Inspect common publicly embedded state objects without executing JavaScript.
     state_pattern = re.compile(
-        r"(?:window\\.)?(?:__NEXT_DATA__|SIGI_STATE|__UNIVERSAL_DATA_FOR_REHYDRATION__|ytInitialData)\\s*=\\s*",
+        r"(?:window\.)?(?:__NEXT_DATA__|SIGI_STATE|__UNIVERSAL_DATA_FOR_REHYDRATION__|ytInitialData)\s*=\s*",
         re.I,
     )
     decoder = json.JSONDecoder()
