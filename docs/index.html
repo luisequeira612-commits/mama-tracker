@@ -3,267 +3,183 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#160d19">
-  <meta name="description" content="Estadísticas del canal oficial de YG NEXT MONSTER: vistas, crecimiento horario y suscriptores.">
-  <title>YG NEXT MONSTER · Tracker</title>
+  <meta name="theme-color" content="#080a09">
+  <meta name="description" content="YG NEXT MONSTER — panel independiente de estadísticas del canal oficial, vídeos y redes sociales.">
+  <title>YG NEXT MONSTER — MONITOR</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      color-scheme: dark;
-      --bg: #120d19;
-      --panel: #211629;
-      --panel2: #2b1c35;
-      --pink: #ff5b91;
-      --violet: #c78bff;
-      --white: #fff5fb;
-      --muted: #c0aabd;
-      --line: #4a3453;
-      --green: #72dda0;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      color: var(--white);
-      background:
-        radial-gradient(ellipse at 85% 0%, rgba(199,139,255,.14), transparent 42%),
-        radial-gradient(ellipse at 0% 35%, rgba(255,91,145,.09), transparent 35%),
-        linear-gradient(150deg, var(--bg), #24132b);
-      font-family: Inter, system-ui, sans-serif;
-    }
-    main { width: min(900px, calc(100% - 28px)); margin: auto; padding: 30px 0 54px; }
-    header { padding: 12px 0 22px; }
-    .eyebrow { color: var(--pink); font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
-    h1 { margin: 9px 0 6px; font: 700 clamp(37px, 9vw, 62px)/.95 "Cormorant Garamond", serif; letter-spacing: -.025em; }
-    h1 span { color: var(--pink); }
-    .subtitle { margin: 0; color: var(--muted); font-size: 12px; }
-    .updated { margin-top: 12px; color: var(--violet); font: 500 10px/1.5 ui-monospace, monospace; }
-    .notice { margin-top: 13px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); font-size: 11px; line-height: 1.55; }
-    .stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin: 16px 0 28px; }
-    .stat { min-width: 0; padding: 16px 14px; border: 1px solid var(--line); border-radius: 13px; background: rgba(33,22,41,.88); }
-    .stat-label { color: var(--muted); font-size: 10px; line-height: 1.4; }
-    .stat-value { margin-top: 7px; font: 700 clamp(20px, 5vw, 30px)/1 "Cormorant Garamond", serif; overflow-wrap: anywhere; }
-    .stat-change { margin-top: 6px; color: var(--green); font-size: 10px; line-height: 1.4; }
-    .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 28px 0 12px; }
-    h2 { margin: 0; font: 600 27px/1 "Cormorant Garamond", serif; color: var(--pink); }
-    .section-note { color: var(--muted); font-size: 10px; text-align: right; }
-    .socials { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 9px; }
-    .social { display: block; min-width: 0; padding: 13px; color: var(--white); text-decoration: none; border: 1px solid var(--line); border-radius: 11px; background: rgba(33,22,41,.8); transition: border-color .2s, transform .2s; }
-    .social:hover { border-color: var(--violet); transform: translateY(-2px); }
-    .social-name { color: var(--violet); font-size: 12px; font-weight: 700; }
-    .social-handle { margin-top: 5px; color: var(--muted); font-size: 10px; overflow-wrap: anywhere; }
-    .social-count { margin-top: 10px; font-size: 11px; }
-    .videos { display: grid; gap: 10px; }
-    .video { display: grid; grid-template-columns: 150px minmax(0,1fr); gap: 13px; padding: 11px; border: 1px solid var(--line); border-radius: 13px; background: rgba(33,22,41,.88); }
-    .video img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; background: var(--panel2); }
-    .video-title { display: block; color: var(--white); font-size: 13px; font-weight: 600; line-height: 1.4; text-decoration: none; }
-    .video-title:hover { color: var(--pink); }
-    .video-date { margin-top: 5px; color: var(--muted); font-size: 10px; }
-    .video-bottom { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 11px; font-size: 11px; }
-    .video-views { font-weight: 700; }
-    .video-growth { color: var(--green); }
-    .empty { padding: 20px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 12px; font-size: 12px; line-height: 1.6; }
-    .footer { margin-top: 30px; color: var(--muted); font-size: 10px; line-height: 1.6; text-align: center; }
-    a:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
-    @media (max-width: 620px) {
-      main { padding-top: 23px; }
-      .stats { gap: 7px; }
-      .stat { padding: 12px 9px; }
-      .stat-label { font-size: 9px; }
-      .stat-value { font-size: clamp(18px, 5.3vw, 25px); }
-      .socials { grid-template-columns: repeat(2, minmax(0,1fr)); }
-      .video { grid-template-columns: 112px minmax(0,1fr); gap: 10px; padding: 9px; }
-      .video-title { font-size: 11px; }
-      .video-bottom { gap: 7px; font-size: 10px; }
-    }
-    @media (max-width: 360px) {
-      .video { grid-template-columns: 1fr; }
-      .video img { max-height: 190px; }
-    }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+    :root{color-scheme:dark;--bg:#080a09;--surface:#101411;--surface2:#151b16;--line:#28332a;--text:#f2f5f0;--muted:#8e9b90;--lime:#c7ff38;--lime2:#9dce20;--white:#fff;--mono:"DM Mono",monospace;--display:"Space Grotesk",sans-serif;--body:"Manrope",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:14px;min-height:100vh}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 82% 2%,rgba(199,255,56,.09),transparent 32%),radial-gradient(ellipse at 4% 42%,rgba(91,120,68,.07),transparent 30%)}a{color:inherit}button,input,select{font:inherit}.shell{width:min(1180px,calc(100% - 44px));margin:auto}.topbar{height:68px;border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 13px var(--display);letter-spacing:.11em}.brand-mark{width:27px;height:27px;display:grid;place-items:center;background:var(--lime);color:#10140b;font:800 13px var(--display);transform:rotate(-8deg)}.topnav{display:flex;gap:25px;color:#a6b0a7;font-size:11px;font-weight:700}.topnav a{text-decoration:none;transition:color .2s}.topnav a:hover{color:var(--lime)}.live-pill{display:flex;align-items:center;gap:8px;color:var(--lime);font:10px var(--mono);letter-spacing:.08em}.live-dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+.hero{position:relative;overflow:hidden;min-height:290px;margin:27px 0 18px;padding:40px 42px;border:1px solid #35412e;background:linear-gradient(110deg,rgba(17,24,16,.98),rgba(12,16,12,.88) 56%,rgba(31,43,20,.82));display:flex;align-items:center;justify-content:space-between;gap:20px}.hero:before{content:"";position:absolute;width:410px;height:410px;right:5%;top:-210px;border:1px solid rgba(199,255,56,.16);border-radius:50%;box-shadow:0 0 0 36px rgba(199,255,56,.025),0 0 0 72px rgba(199,255,56,.02),0 0 100px rgba(199,255,56,.07)}.hero:after{content:"";position:absolute;right:10%;bottom:-100px;width:230px;height:230px;background:linear-gradient(135deg,rgba(199,255,56,.13),transparent 65%);transform:rotate(45deg);filter:blur(4px)}.hero-copy,.hero-side{position:relative;z-index:1}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--lime);font:10px var(--mono);letter-spacing:.18em;text-transform:uppercase}.eyebrow:before{content:"";width:22px;height:1px;background:var(--lime)}h1{margin:20px 0 10px;font:700 clamp(42px,7.4vw,82px)/.91 var(--display);letter-spacing:-.075em}h1 span{display:block;color:var(--lime)}.hero-desc{max-width:490px;color:#aab4a9;font-size:13px;line-height:1.7}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:40px;padding:0 16px;border:1px solid var(--line);text-decoration:none;font-size:11px;font-weight:800;transition:transform .2s,border-color .2s}.button:hover{transform:translateY(-2px);border-color:var(--lime)}.button.primary{background:var(--lime);border-color:var(--lime);color:#11160a}.button.secondary{background:rgba(255,255,255,.025);color:var(--text)}.hero-side{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;text-align:right}.hero-index{color:rgba(199,255,56,.42);font:11px var(--mono);letter-spacing:.12em}.hero-stamp{width:118px;height:118px;border:1px solid rgba(199,255,56,.38);border-radius:50%;display:grid;place-items:center;color:var(--lime);font:700 11px var(--display);letter-spacing:.12em;line-height:1.5;text-align:center;transform:rotate(12deg)}.hero-stamp b{font-size:24px;display:block}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:37px 0 15px}.section-kicker{color:var(--lime);font:10px var(--mono);letter-spacing:.15em;text-transform:uppercase}.section-title{margin:5px 0 0;font:600 24px var(--display);letter-spacing:-.045em}.section-meta{color:var(--muted);font:10px var(--mono);text-align:right}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.metric{position:relative;min-width:0;padding:18px 18px 16px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(21,28,21,.96),rgba(13,17,14,.96));overflow:hidden}.metric:after{content:"";position:absolute;right:-22px;top:-28px;width:75px;height:75px;border:1px solid rgba(199,255,56,.13);border-radius:50%}.metric-label{color:#9aa69b;font-size:10px;font-weight:700;letter-spacing:.05em}.metric-value{margin-top:12px;font:600 clamp(24px,3vw,34px)/1 var(--display);letter-spacing:-.06em;overflow-wrap:anywhere}.metric-foot{margin-top:10px;color:var(--muted);font:10px var(--mono);line-height:1.5}.metric-foot.accent{color:var(--lime)}.overview-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:12px;margin-top:12px}.panel{min-width:0;padding:20px;border:1px solid var(--line);background:rgba(16,20,17,.92)}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:19px}.panel-title{font:600 14px var(--display)}.panel-note{color:var(--muted);font:9px var(--mono);text-align:right}.chart{display:grid;gap:15px}.bar-row{display:grid;grid-template-columns:minmax(100px,1.1fr) 2fr auto;align-items:center;gap:12px}.bar-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#d7ded6;font-size:10px}.bar-track{height:7px;background:#252d25;overflow:hidden}.bar-fill{height:100%;background:linear-gradient(90deg,var(--lime2),var(--lime));box-shadow:0 0 13px rgba(199,255,56,.22)}.bar-value{min-width:57px;text-align:right;color:var(--muted);font:9px var(--mono)}.growth-feature{height:100%;min-height:180px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(ellipse at 95% 5%,rgba(199,255,56,.11),transparent 52%),rgba(16,20,17,.92)}.growth-number{margin:16px 0 5px;font:600 clamp(33px,5vw,50px)/1 var(--display);letter-spacing:-.07em}.growth-caption{color:var(--muted);font-size:11px;line-height:1.6}.status-line{display:flex;align-items:center;gap:8px;margin-top:20px;color:var(--lime);font:9px var(--mono);letter-spacing:.06em}.status-line .live-dot{width:6px;height:6px}
+.social-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}.social-card{display:flex;min-width:0;min-height:104px;flex-direction:column;justify-content:space-between;padding:13px;border:1px solid var(--line);background:var(--surface);text-decoration:none;transition:transform .2s,border-color .2s,background .2s}.social-card:hover{transform:translateY(-3px);border-color:var(--lime);background:var(--surface2)}.social-icon{width:27px;height:27px;display:grid;place-items:center;border:1px solid #45523c;color:var(--lime);font:700 10px var(--display)}.social-name{margin-top:14px;font-size:11px;font-weight:800}.social-handle{margin-top:3px;color:var(--muted);font:9px var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.video-tools{display:flex;align-items:center;gap:9px}.search{width:min(220px,40vw);height:37px;padding:0 11px;border:1px solid var(--line);background:var(--surface);color:var(--text);outline:none;font-size:10px}.search:focus,.sort:focus{border-color:var(--lime)}.sort{height:37px;padding:0 10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:10px;outline:none}.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.video-card{min-width:0;border:1px solid var(--line);background:var(--surface);transition:transform .2s,border-color .2s;overflow:hidden}.video-card:hover{transform:translateY(-3px);border-color:#758b43}.thumb-wrap{position:relative;display:block;aspect-ratio:16/9;background:#1c241c;overflow:hidden}.thumb{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}.video-card:hover .thumb{transform:scale(1.035)}.play-mark{position:absolute;right:12px;bottom:12px;width:34px;height:34px;display:grid;place-items:center;background:var(--lime);color:#111;font-size:13px}.video-content{padding:14px}.video-title{display:-webkit-box;min-height:40px;overflow:hidden;-webkit-line-clamp:2;-webkit-box-orient:vertical;color:var(--text);font-size:12px;font-weight:800;line-height:1.6;text-decoration:none}.video-title:hover{color:var(--lime)}.video-date{margin-top:7px;color:var(--muted);font:9px var(--mono)}.video-stats{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.video-views{font:11px var(--mono);font-weight:500}.video-growth{color:var(--lime);font:9px var(--mono);text-align:right}.empty{padding:25px;text-align:center;color:var(--muted);border:1px dashed var(--line);font-size:11px;line-height:1.7}.notice{margin-top:13px;padding:12px 14px;border-left:2px solid var(--lime);background:rgba(199,255,56,.045);color:#aab5a9;font-size:10px;line-height:1.7}.footer{margin:42px 0 25px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;color:var(--muted);font:9px/1.7 var(--mono)}.footer a{color:var(--lime);text-decoration:none}.updated-time{color:#b3bdb3}
+@media(max-width:800px){.hero{padding:30px 26px}.hero-stamp{width:94px;height:94px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.social-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.overview-grid{grid-template-columns:1fr}.growth-feature{min-height:160px}}
+@media(max-width:560px){.shell{width:min(100% - 26px,1180px)}.topbar{height:58px}.topnav{display:none}.hero{min-height:260px;margin-top:14px;padding:27px 20px}.hero-side{display:none}h1{font-size:clamp(43px,12vw,62px)}.hero-desc{font-size:11px}.section-head{margin-top:30px}.section-title{font-size:21px}.metrics{gap:7px}.metric{padding:14px 12px}.metric-value{font-size:25px}.metric-label{font-size:9px}.metric-foot{font-size:9px}.panel{padding:15px}.social-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.social-card{min-height:92px;padding:10px}.social-name{font-size:10px}.social-handle{font-size:8px}.video-tools{width:100%}.search{flex:1;width:1px}.sort{max-width:125px}.video-grid{grid-template-columns:1fr;gap:10px}.video-card{display:grid;grid-template-columns:42% 1fr}.thumb-wrap{height:100%;aspect-ratio:auto;min-height:130px}.video-content{padding:11px}.video-title{font-size:10px;min-height:0}.video-date{font-size:8px}.video-stats{display:block;margin-top:10px;padding-top:8px}.video-growth{text-align:left;margin-top:5px}.footer{display:block}.footer span{display:block;margin-top:6px}.bar-row{grid-template-columns:minmax(85px,1fr) 1.5fr auto;gap:7px}.bar-name{font-size:9px}.bar-value{min-width:48px;font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
 <body>
-<main>
-  <header>
-    <div class="eyebrow">YG Entertainment · Official channel tracker</div>
-    <h1>YG NEXT <span>MONSTER</span></h1>
-    <p class="subtitle">Vistas, actividad y crecimiento del canal oficial.</p>
-    <div id="updated" class="updated">Cargando estadísticas…</div>
-    <div id="notice" class="notice" hidden></div>
-  </header>
+  <div class="shell">
+    <nav class="topbar" aria-label="Navegación principal">
+      <a class="brand" href="#"><span class="brand-mark">Y</span><span>YG / MONITOR</span></a>
+      <div class="topnav"><a href="#overview">OVERVIEW</a><a href="#socials">SOCIALS</a><a href="#videos">VIDEOS</a></div>
+      <div class="live-pill"><span class="live-dot"></span> TRACKER ONLINE</div>
+    </nav>
 
-  <section class="stats" aria-label="Estadísticas del canal">
-    <article class="stat">
-      <div class="stat-label">Suscriptores en YouTube</div>
-      <div id="subscribers" class="stat-value">—</div>
-      <div id="subscriber-growth" class="stat-change">Esperando datos</div>
-    </article>
-    <article class="stat">
-      <div class="stat-label">Vistas ganadas por hora</div>
-      <div id="hour-growth" class="stat-value">—</div>
-      <div class="stat-change">Canal completo · estimación móvil</div>
-    </article>
-    <article class="stat">
-      <div class="stat-label">Vídeos públicos</div>
-      <div id="video-count" class="stat-value">—</div>
-      <div id="total-views" class="stat-change">— reproducciones acumuladas</div>
-    </article>
-  </section>
+    <header class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">YG ENTERTAINMENT · OFFICIAL CHANNEL</div>
+        <h1>YG NEXT <span>MONSTER.</span></h1>
+        <p class="hero-desc">A live-style command center for the next generation. Sigue las reproducciones, el crecimiento y cada publicación oficial desde un solo lugar.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://www.youtube.com/@YG_NEXTMONSTER" target="_blank" rel="noopener noreferrer">▶ &nbsp; CANAL OFICIAL</a>
+          <a class="button secondary" href="#videos">EXPLORAR VÍDEOS <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <div class="hero-side"><div class="hero-index">FIELD REPORT / 001</div><div class="hero-stamp"><div><b>YG</b>NEXT<br>MONSTER</div></div><div class="hero-index">GLOBAL FAN MONITOR</div></div>
+    </header>
 
-  <section>
-    <div class="section-title">
-      <h2>Redes oficiales</h2>
-      <span class="section-note">Perfiles verificados por los enlaces del canal</span>
-    </div>
-    <div id="socials" class="socials"></div>
-    <p class="notice">Los contadores de seguidores de Instagram, X, TikTok y otras redes no se muestran porque no hay una fuente pública y estable que permita consultarlos de forma fiable y gratuita. No se presentan estimaciones como cifras oficiales.</p>
-  </section>
+    <section id="overview" aria-labelledby="overview-title">
+      <div class="section-head"><div><div class="section-kicker">01 / CHANNEL OVERVIEW</div><h2 class="section-title" id="overview-title">En números</h2></div><div class="section-meta" id="updated">Cargando datos…</div></div>
+      <div class="metrics">
+        <article class="metric"><div class="metric-label">YOUTUBE SUBSCRIBERS</div><div class="metric-value" id="subscribers">—</div><div class="metric-foot" id="subscriber-growth">Recopilando historial</div></article>
+        <article class="metric"><div class="metric-label">VIEWS / HOUR</div><div class="metric-value" id="hour-growth">—</div><div class="metric-foot">Canal completo · última hora</div></article>
+        <article class="metric"><div class="metric-label">PUBLIC VIDEOS</div><div class="metric-value" id="video-count">—</div><div class="metric-foot" id="total-views">— vistas acumuladas</div></article>
+        <article class="metric"><div class="metric-label">TOTAL VIDEO VIEWS</div><div class="metric-value" id="video-total">—</div><div class="metric-foot">Suma de los vídeos detectados</div></article>
+      </div>
+      <div class="overview-grid">
+        <article class="panel"><div class="panel-head"><div class="panel-title">Vídeos con más reproducciones</div><div class="panel-note">RANKING ACTUAL</div></div><div class="chart" id="ranking"><div class="empty">Preparando ranking…</div></div></article>
+        <article class="panel growth-feature"><div><div class="panel-head"><div class="panel-title">Crecimiento de suscriptores</div><div class="panel-note">24 HORAS</div></div><div class="growth-number" id="daily-growth">—</div><div class="growth-caption" id="growth-caption">El indicador aparecerá cuando exista historial suficiente para comparar capturas.</div></div><div class="status-line"><span class="live-dot"></span> <span id="data-status">ESPERANDO DATOS</span></div></article>
+      </div>
+      <div class="notice" id="notice" hidden></div>
+    </section>
 
-  <section>
-    <div class="section-title">
-      <h2>Vídeos oficiales</h2>
-      <span id="video-summary" class="section-note">Actualización cada 15 minutos</span>
-    </div>
-    <div id="videos" class="videos" aria-live="polite">
-      <div class="empty">Cargando vídeos del canal…</div>
-    </div>
-  </section>
+    <section id="socials" aria-labelledby="social-title">
+      <div class="section-head"><div><div class="section-kicker">02 / OFFICIAL NETWORKS</div><h2 class="section-title" id="social-title">Encuéntralas</h2></div><div class="section-meta">SOLO PERFILES OFICIALES</div></div>
+      <div class="social-grid" id="social-grid"></div>
+      <div class="notice">Los seguidores de redes externas no se muestran todavía: no existe una fuente pública, estable y gratuita que permita verificar esos contadores. Preferimos dejar el dato pendiente antes que inventarlo.</div>
+    </section>
 
-  <div class="footer">
-    Datos públicos de YouTube Data API v3 · Capturas cada 15 minutos · Crecimiento por hora y por 24 horas cuando existe historial suficiente.<br>
-    <a href="https://www.youtube.com/@YG_NEXTMONSTER" target="_blank" rel="noopener" style="color:var(--violet)">Abrir canal oficial de YouTube</a>
+    <section id="videos" aria-labelledby="videos-title">
+      <div class="section-head"><div><div class="section-kicker">03 / VIDEO ARCHIVE</div><h2 class="section-title" id="videos-title">Últimos lanzamientos</h2></div><div class="section-meta" id="video-summary">REFRESCO CADA 15 MIN</div></div>
+      <div class="video-tools"><input class="search" id="video-search" type="search" placeholder="Buscar vídeo…" aria-label="Buscar vídeos"><select class="sort" id="video-sort" aria-label="Ordenar vídeos"><option value="views">Más vistos</option><option value="recent">Más recientes</option><option value="growth">Mayor crecimiento</option></select></div>
+      <div class="video-grid" id="video-grid" aria-live="polite"><div class="empty">Cargando vídeos oficiales…</div></div>
+    </section>
+
+    <footer class="footer"><div>YG NEXT MONSTER · FAN-MADE STATISTICS DASHBOARD<br>Datos públicos de YouTube Data API v3. No afiliado a YG Entertainment.</div><span>CAPTURAS CADA 15 MIN · <a href="https://www.youtube.com/@YG_NEXTMONSTER" target="_blank" rel="noopener noreferrer">YOUTUBE OFICIAL ↗</a></span></footer>
   </div>
-</main>
 <script>
 (() => {
-  const $ = selector => document.querySelector(selector);
-  const nf = new Intl.NumberFormat("en-US");
-  const compact = new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 });
-
-  function format(value) {
-    return value === null || value === undefined ? "—" : nf.format(Number(value));
-  }
-
-  function changeText(value, unit) {
-    if (value === null || value === undefined) return "Recopilando historial";
-    const amount = Number(value);
-    const prefix = amount > 0 ? "+" : amount < 0 ? "−" : "";
-    return prefix + nf.format(Math.abs(amount)) + " " + unit;
-  }
-
+  "use strict";
+  const $ = (selector) => document.querySelector(selector);
+  const number = new Intl.NumberFormat("en-US");
+  const short = new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 });
+  let videos = [];
+  const socialInitials = { Instagram:"IG", X:"X", TikTok:"TT", Facebook:"f", Weibo:"WB", Bilibili:"BL" };
+  const fmt = value => value === null || value === undefined || !Number.isFinite(Number(value)) ? "—" : number.format(Number(value));
+  const signed = (value, unit) => {
+    if (value === null || value === undefined || !Number.isFinite(Number(value))) return "Recopilando historial";
+    const n = Number(value);
+    return (n > 0 ? "+" : n < 0 ? "−" : "") + number.format(Math.abs(n)) + " " + unit;
+  };
+  const safeDate = value => {
+    if (!value) return "Fecha no disponible";
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? "Fecha no disponible" : date.toLocaleDateString("es-NI", {year:"numeric",month:"short",day:"numeric",timeZone:"America/Managua"});
+  };
   function renderSocials(items) {
-    const root = $("#socials");
+    const root = $("#social-grid");
     root.replaceChildren();
     (items || []).forEach(item => {
       const link = document.createElement("a");
-      link.className = "social";
+      link.className = "social-card";
       link.href = item.url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
-      const name = document.createElement("div");
+      const icon = document.createElement("span");
+      icon.className = "social-icon";
+      icon.textContent = socialInitials[item.name] || item.name.slice(0,2).toUpperCase();
+      const name = document.createElement("span");
       name.className = "social-name";
       name.textContent = item.name;
-      const handle = document.createElement("div");
+      const handle = document.createElement("span");
       handle.className = "social-handle";
-      handle.textContent = item.handle || item.url;
-      const count = document.createElement("div");
-      count.className = "social-count";
-      count.textContent = "Abrir perfil ↗";
-      link.append(name, handle, count);
-      root.appendChild(link);
+      handle.textContent = item.handle || "Perfil oficial";
+      link.append(icon,name,handle);
+      root.append(link);
     });
   }
-
-  function renderVideos(items) {
-    const root = $("#videos");
+  function renderRanking(items) {
+    const root = $("#ranking");
     root.replaceChildren();
-    if (!Array.isArray(items) || items.length === 0) {
-      const empty = document.createElement("div");
-      empty.className = "empty";
-      empty.textContent = "Los vídeos aparecerán aquí después de la primera ejecución correcta de GitHub Actions.";
-      root.appendChild(empty);
-      return;
-    }
-    items.forEach((video, index) => {
-      const card = document.createElement("article");
-      card.className = "video";
-      const imageLink = document.createElement("a");
-      imageLink.href = video.url;
-      imageLink.target = "_blank";
-      imageLink.rel = "noopener noreferrer";
-      const image = document.createElement("img");
-      image.src = video.thumbnail || `https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/hqdefault.jpg`;
-      image.alt = video.title;
-      image.loading = index < 3 ? "eager" : "lazy";
-      imageLink.appendChild(image);
-
-      const info = document.createElement("div");
-      const title = document.createElement("a");
-      title.className = "video-title";
-      title.href = video.url;
-      title.target = "_blank";
-      title.rel = "noopener noreferrer";
-      title.textContent = video.title;
-      const date = document.createElement("div");
-      date.className = "video-date";
-      date.textContent = video.published_at
-        ? "Publicado: " + new Date(video.published_at).toLocaleDateString("es-NI", { year: "numeric", month: "short", day: "numeric" })
-        : "Vídeo oficial";
-      const bottom = document.createElement("div");
-      bottom.className = "video-bottom";
-      const views = document.createElement("span");
-      views.className = "video-views";
-      views.textContent = format(video.views) + " vistas";
-      const growth = document.createElement("span");
-      growth.className = "video-growth";
-      growth.textContent = video.views_gained_last_hour === null || video.views_gained_last_hour === undefined
-        ? "Calculando vistas/h"
-        : changeText(video.views_gained_last_hour, "vistas/h");
-      bottom.append(views, growth);
-      info.append(title, date, bottom);
-      card.append(imageLink, info);
-      root.appendChild(card);
+    const sorted = [...items].sort((a,b) => Number(b.views||0)-Number(a.views||0)).slice(0,5);
+    if (!sorted.length) { root.innerHTML = '<div class="empty">No hay vídeos disponibles.</div>'; return; }
+    const max = Math.max(1, ...sorted.map(v => Number(v.views)||0));
+    sorted.forEach((video,index) => {
+      const row = document.createElement("div"); row.className = "bar-row";
+      const label = document.createElement("div"); label.className = "bar-name"; label.textContent = video.title;
+      const track = document.createElement("div"); track.className = "bar-track";
+      const fill = document.createElement("div"); fill.className = "bar-fill"; fill.style.width = ((Number(video.views)||0)/max*100).toFixed(1)+"%"; track.append(fill);
+      const value = document.createElement("div"); value.className = "bar-value"; value.textContent = short.format(Number(video.views)||0);
+      row.append(label,track,value); root.append(row);
     });
   }
-
-  function render(data) {
-    $("#updated").textContent = data.updated_kst_text
-      ? "Última actualización: " + data.updated_kst_text
-      : "Esperando la primera actualización";
-    $("#subscribers").textContent = data.channel?.hidden_subscribers
-      ? "Ocultos"
-      : format(data.channel?.subscribers);
-    $("#subscriber-growth").textContent = changeText(data.subscribers_gained_last_day, "suscriptores en 24 h");
-    $("#hour-growth").textContent = format(data.views_gained_last_hour);
-    $("#video-count").textContent = format(data.channel?.video_count);
-    $("#total-views").textContent = compact.format(Number(data.channel?.total_views || 0)) + " vistas del canal";
-    $("#video-summary").textContent = (data.videos || []).length + " vídeos detectados · refresco cada 5 min";
-    const notice = $("#notice");
-    if (data.demo) {
-      notice.hidden = false;
-      notice.textContent = "El panel ya está preparado. Esperando la primera ejecución real para mostrar estadísticas.";
-    } else {
-      notice.hidden = true;
-    }
-    renderSocials(data.socials);
-    renderVideos(data.videos);
+  function renderVideos() {
+    const root = $("#video-grid");
+    root.replaceChildren();
+    const query = $("#video-search").value.trim().toLocaleLowerCase("es");
+    const sort = $("#video-sort").value;
+    const list = videos.filter(v => String(v.title||"").toLocaleLowerCase("es").includes(query));
+    list.sort((a,b) => sort === "recent" ? new Date(b.published_at||0)-new Date(a.published_at||0) : sort === "growth" ? (Number(b.views_gained_last_hour)||-Infinity)-(Number(a.views_gained_last_hour)||-Infinity) : Number(b.views||0)-Number(a.views||0));
+    if (!list.length) { const empty=document.createElement("div");empty.className="empty";empty.textContent="No encontramos vídeos con esa búsqueda.";root.append(empty);return; }
+    list.forEach(video => {
+      const card=document.createElement("article");card.className="video-card";
+      const thumbLink=document.createElement("a");thumbLink.className="thumb-wrap";thumbLink.href=video.url;thumbLink.target="_blank";thumbLink.rel="noopener noreferrer";
+      const img=document.createElement("img");img.className="thumb";img.src=video.thumbnail||("https://i.ytimg.com/vi/"+encodeURIComponent(video.id)+"/hqdefault.jpg");img.alt=video.title||"Miniatura de vídeo oficial";img.loading="lazy";
+      const play=document.createElement("span");play.className="play-mark";play.textContent="▶";thumbLink.append(img,play);
+      const content=document.createElement("div");content.className="video-content";
+      const title=document.createElement("a");title.className="video-title";title.href=video.url;title.target="_blank";title.rel="noopener noreferrer";title.textContent=video.title;
+      const date=document.createElement("div");date.className="video-date";date.textContent="PUBLICADO · "+safeDate(video.published_at);
+      const stats=document.createElement("div");stats.className="video-stats";
+      const views=document.createElement("span");views.className="video-views";views.textContent=fmt(video.views)+" views";
+      const growth=document.createElement("span");growth.className="video-growth";growth.textContent=video.views_gained_last_hour==null?"VISTAS/H · PENDIENTE":signed(video.views_gained_last_hour,"/ H");
+      stats.append(views,growth);content.append(title,date,stats);card.append(thumbLink,content);root.append(card);
+    });
   }
-
+  function render(data) {
+    videos=Array.isArray(data.videos)?data.videos:[];
+    $("#updated").textContent="ÚLTIMA CAPTURA · "+(data.updated ? new Date(data.updated).toLocaleString("es-NI",{dateStyle:"medium",timeStyle:"short",timeZone:"America/Managua"})+" (MANAGUA)" : "PENDIENTE");
+    $("#subscribers").textContent=data.channel?.hidden_subscribers?"Ocultos":fmt(data.channel?.subscribers);
+    $("#subscriber-growth").textContent=signed(data.subscribers_gained_last_day,"en 24 h");
+    $("#hour-growth").textContent=fmt(data.views_gained_last_hour);
+    $("#video-count").textContent=fmt(data.channel?.video_count);
+    $("#total-views").textContent=short.format(Number(data.channel?.total_views)||0)+" vistas del canal";
+    $("#video-total").textContent=short.format(Number(data.total_video_views)||0);
+    $("#daily-growth").textContent=data.subscribers_gained_last_day==null?"—":signed(data.subscribers_gained_last_day,"");
+    $("#growth-caption").textContent=data.subscribers_gained_last_day==null?"Se activará cuando el historial tenga capturas separadas por aproximadamente 24 horas.":"Cambio neto de suscriptores durante las últimas 24 horas.";
+    $("#data-status").textContent=data.growth_available?"HISTORIAL ACTIVO":"RECOPILANDO HISTORIAL";
+    $("#video-summary").textContent=videos.length+" VÍDEOS DETECTADOS · ACTUALIZACIÓN CADA 15 MIN";
+    const notice=$("#notice");
+    if(data.demo){notice.hidden=false;notice.textContent="Panel en modo de demostración: esperando la primera captura real de estadísticas.";}else{notice.hidden=true;}
+    renderSocials(data.socials);renderRanking(videos);renderVideos();
+  }
   async function load() {
     try {
-      const response = await fetch("stats.json?t=" + Date.now(), { cache: "no-store" });
-      if (!response.ok) throw new Error("HTTP " + response.status);
+      const response=await fetch("stats.json?t="+Date.now(),{cache:"no-store"});
+      if(!response.ok)throw new Error("HTTP "+response.status);
       render(await response.json());
-    } catch (error) {
-      $("#updated").textContent = "No se pudieron cargar los datos: " + error.message;
+    } catch(error) {
+      $("#updated").textContent="NO SE PUDIERON CARGAR LOS DATOS · "+error.message;
+      $("#data-status").textContent="CONEXIÓN PENDIENTE";
     }
   }
-
+  $("#video-search").addEventListener("input",renderVideos);
+  $("#video-sort").addEventListener("change",renderVideos);
   load();
-  setInterval(load, 5 * 60 * 1000);
+  setInterval(load,5*60*1000);
 })();
 </script>
 </body>
