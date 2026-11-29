@@ -159,7 +159,8 @@ def nearest_snapshot(history, now, minimum_minutes, maximum_minutes, target_minu
         age = (now - captured).total_seconds() / 60
         if minimum_minutes <= age <= maximum_minutes:
             candidates.append((abs(age - target_minutes), captured, snapshot))
-    return min(candidates, key=lambda item: item[0])[2:] if candidates else (None, None)
+    best = min(candidates, key=lambda item: item[0]) if candidates else None
+    return (best[1], best[2]) if best else (None, None)
 
 
 def growth_since(history, now, current_views, current_subscribers, minimum_minutes, maximum_minutes, target_minutes):
