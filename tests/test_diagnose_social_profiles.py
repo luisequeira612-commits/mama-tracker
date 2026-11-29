@@ -13,6 +13,13 @@ class PublicProfileParserTests(unittest.TestCase):
         self.assertEqual(result["candidate"]["value"], 12300)
         self.assertEqual(result["candidate"]["precision"], "approximate")
 
+    def test_reads_follower_count_from_embedded_next_data(self):
+        html = '<script>window.__NEXT_DATA__ = {"props":{"pageProps":{"followerCount":1234}}};</script>'
+        result = parse_profile_html(html)
+        self.assertEqual(result["status"], "candidate_found")
+        self.assertEqual(result["candidate"]["value"], 1234)
+        self.assertEqual(result["candidate"]["field"], "followerCount")
+
     def test_does_not_treat_likes_as_followers(self):
         result = parse_profile_html('<meta name="description" content="12.3K likes and 100 posts"/>')
         self.assertEqual(result["status"], "no_public_counter")
