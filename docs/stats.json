@@ -2,16 +2,16 @@
   "demo": false,
   "event": "MAMA 2026",
   "day": "Day 1 + Day 2",
-  "updated": "2026-11-29T08:45:44.780935Z",
-  "updated_kst_text": "29 Nov at 17:45 KST",
-  "total_views": 101977947,
-  "total_collaboration_views": 16653228,
+  "updated": "2026-11-29T09:00:44.534091Z",
+  "updated_kst_text": "29 Nov at 18:00 KST",
+  "total_views": 102023908,
+  "total_collaboration_views": 16658343,
   "total_videos": 69,
   "total_acts": 26,
   "acts": [
     {
       "artist": "BIGBANG",
-      "views": 14702770,
+      "views": 14706385,
       "songs": 3,
       "videos": 4,
       "collabs": 0,
@@ -20,91 +20,91 @@
         {
           "id": "FGBnglnOBsE",
           "title": "[#2026MAMA] 태양 - BAD + LIVE FAST DIE SLOW | Mnet 261121 방송",
-          "views": 310078,
+          "views": 310604,
           "collab": false
         },
         {
           "id": "f0-Oq0kh298",
           "title": "[#2026MAMA] BIGBANG (빅뱅) - BAD + LIVE FAST DIE SLOW + 기립 (GiiiRIP) + BiiiG | Mnet 261121 방송",
-          "views": 7395999,
+          "views": 7396994,
           "collab": false
         },
         {
           "id": "FHl9ST9GaKE",
           "title": "[#2026MAMA] BIGBANG (빅뱅) - 기립 (GiiiRIP) | Mnet 261121 방송",
-          "views": 3887031,
+          "views": 3888248,
           "collab": false
         },
         {
           "id": "WLhXrEjMAZE",
           "title": "[#2026MAMA] BIGBANG (빅뱅) - BiiiG | Mnet 261121 방송",
-          "views": 3109662,
+          "views": 3110539,
           "collab": false
         }
       ],
       "rank": 1,
       "share_tenths": 144,
-      "views_gained_last_hour": 16686
+      "views_gained_last_hour": 18610
     },
     {
       "artist": "BABYMONSTER",
-      "views": 11258054,
+      "views": 11262304,
       "songs": 2,
       "videos": 2,
       "collabs": 1,
-      "collab_views": 3650683,
+      "collab_views": 3650891,
       "video_list": [
         {
           "id": "iIaw6HvS09Y",
           "title": "[#2026MAMA] BABYMONSTER - INTRO + DESERVE + 춤(CHOOM) (MAMA Ver.) | Mnet 261120 방송",
-          "views": 7607371,
+          "views": 7611413,
           "collab": false
         },
         {
           "id": "3JvKNtTN3jk",
           "title": "[#2026MAMA] 스트릿 월드 파이터 : 디렉터스 워 X BABYMONSTER - ‘A MUSIC INTERSTELLAR’ | Mnet 261120 방송",
-          "views": 3650683,
+          "views": 3650891,
           "collab": true
         }
       ],
       "rank": 2,
       "share_tenths": 110,
-      "views_gained_last_hour": 12518
+      "views_gained_last_hour": 13368
     },
     {
       "artist": "CL",
-      "views": 10000740,
+      "views": 10002305,
       "songs": 4,
       "videos": 3,
       "collabs": 1,
-      "collab_views": 4236538,
+      "collab_views": 4237360,
       "video_list": [
         {
           "id": "bLzWombcRLU",
           "title": "[#2026MAMA] CL - SAY IT TO MY FACE + ICONIC (MAMA Ver.) | Mnet 261120 방송",
-          "views": 1205776,
+          "views": 1205934,
           "collab": false
         },
         {
           "id": "4Y_tDLBs8Pw",
           "title": "[#2026MAMA] CL - Fire + 내가 제일 잘 나가 (MAMA Ver.) | Mnet 261120 방송",
-          "views": 4558426,
+          "views": 4559011,
           "collab": false
         },
         {
           "id": "_Kfx4L0p3SI",
           "title": "[#2026MAMA] CL X ALLDAY PROJECT - ‘STILL THE BADDEST’ | Mnet 261120 방송",
-          "views": 4236538,
+          "views": 4237360,
           "collab": true
         }
       ],
       "rank": 3,
       "share_tenths": 98,
-      "views_gained_last_hour": 6683
+      "views_gained_last_hour": 7286
     },
     {
       "artist": "ILLIT",
-      "views": 6631954,
+      "views": 6633642,
       "songs": 3,
       "videos": 3,
       "collabs": 0,
@@ -113,29 +113,29 @@
         {
           "id": "a7xzBj-vYQ8",
           "title": "[#2026MAMA] 아일릿 (ILLIT) - It′s Me (MAMA Ver.) + D.B : SECRET AGENT + 체포하겠어 | Mnet 261120 방송",
-          "views": 5586241,
+          "views": 5587433,
           "collab": false
         },
         {
           "id": "_IX6zWGr9gk",
           "title": "[#2026MAMA] 아일릿 (ILLIT) - INTRO + It′s Me (MAMA Ver.) | Mnet 261120 방송",
-          "views": 837967,
+          "views": 838432,
           "collab": false
         },
         {
           "id": "26Jb6BZ2ga4",
           "title": "[#2026MAMA] 아일릿 (ILLIT) - D.B : SECRET AGENT + 체포하겠어 | Mnet 261120 방송",
-          "views": 207746,
+          "views": 207777,
           "collab": false
         }
       ],
       "rank": 4,
       "share_tenths": 65,
-      "views_gained_last_hour": 6411
+      "views_gained_last_hour": 7074
     },
     {
       "artist": "CORTIS",
-      "views": 6161646,
+      "views": 6165585,
       "songs": 2,
       "videos": 3,
       "collabs": 0,
@@ -144,29 +144,29 @@
         {
           "id": "ust4rA6wK9E",
           "title": "[#2026MAMA] CORTIS - REDRED + TNT | Mnet 261121 방송",
-          "views": 5054818,
+          "views": 5056430,
           "collab": false
         },
         {
           "id": "E6enZitPATw",
           "title": "[#2026MAMA] CORTIS - REDRED | Mnet 261121 방송",
-          "views": 774005,
+          "views": 776028,
           "collab": false
         },
         {
           "id": "37sl4AGWO9Q",
           "title": "[#2026MAMA] CORTIS - TNT | Mnet 261121 방송",
-          "views": 332823,
+          "views": 333127,
           "collab": false
         }
       ],
       "rank": 5,
       "share_tenths": 60,
-      "views_gained_last_hour": 12932
+      "views_gained_last_hour": 15237
     },
     {
       "artist": "RESCENE",
-      "views": 5888212,
+      "views": 5889396,
       "songs": 2,
       "videos": 3,
       "collabs": 0,
@@ -175,29 +175,29 @@
         {
           "id": "XW0jCabK8vU",
           "title": "[#2026MAMA] RESCENE (리센느) - With (MAMA Ver.) + LOVE ATTACK (MAMA Ver.) | Mnet 261120 방송",
-          "views": 4707453,
+          "views": 4708388,
           "collab": false
         },
         {
           "id": "FzC51U9aB4s",
           "title": "[#2026MAMA] RESCENE (리센느) - With (MAMA Ver.) | Mnet 261120 방송",
-          "views": 343897,
+          "views": 344014,
           "collab": false
         },
         {
           "id": "Nja097GTVXE",
           "title": "[#2026MAMA] RESCENE (리센느) - LOVE ATTACK (MAMA Ver.) | Mnet 261120 방송",
-          "views": 836862,
+          "views": 836994,
           "collab": false
         }
       ],
       "rank": 6,
       "share_tenths": 58,
-      "views_gained_last_hour": 4823
+      "views_gained_last_hour": 5209
     },
     {
       "artist": "ENHYPEN",
-      "views": 5765042,
+      "views": 5766648,
       "songs": 4,
       "videos": 5,
       "collabs": 0,
@@ -206,41 +206,41 @@
         {
           "id": "rBbQ32y7Xm0",
           "title": "[#2026MAMA] ENHYPEN (엔하이픈) - Bloody Paradise | Mnet 261120 방송",
-          "views": 755977,
+          "views": 756398,
           "collab": false
         },
         {
           "id": "glURXZmyTI8",
           "title": "[#2026MAMA] ENHYPEN (엔하이픈) - Big Girls Don't Cry + Knife | Mnet 261120 방송",
-          "views": 745883,
+          "views": 746107,
           "collab": false
         },
         {
           "id": "mYuGfSa1E6A",
           "title": "[#2026MAMA] ENHYPEN (엔하이픈) - I Want You | Mnet 261120 방송",
-          "views": 408867,
+          "views": 408981,
           "collab": false
         },
         {
           "id": "n9iu72mjil0",
           "title": "[#2026MAMA] ENHYPEN (엔하이픈) - ‘PARADISE X DUNE’ | Mnet 261120 방송",
-          "views": 3238006,
+          "views": 3238569,
           "collab": false
         },
         {
           "id": "BaDslhYJRp4",
           "title": "[4K] [#2026MAMA] ENHYPEN (엔하이픈) - ‘PARADISE X DUNE’",
-          "views": 616309,
+          "views": 616593,
           "collab": false
         }
       ],
       "rank": 7,
       "share_tenths": 56,
-      "views_gained_last_hour": 5965
+      "views_gained_last_hour": 6933
     },
     {
       "artist": "LE SSERAFIM",
-      "views": 4924194,
+      "views": 4925008,
       "songs": 2,
       "videos": 3,
       "collabs": 0,
@@ -249,29 +249,29 @@
         {
           "id": "o0MlNWgDjaM",
           "title": "[#2026MAMA] LE SSERAFIM - Saki + SPAGHETTI (MAMA Ver.) | Mnet 261121 방송",
-          "views": 4138929,
+          "views": 4139644,
           "collab": false
         },
         {
           "id": "Yq8rkM9PR_c",
           "title": "[#2026MAMA] LE SSERAFIM - SPAGHETTI (MAMA Ver.) | Mnet 261121 방송",
-          "views": 545776,
+          "views": 545848,
           "collab": false
         },
         {
           "id": "sOh8cxcu820",
           "title": "[#2026MAMA] LE SSERAFIM - Intro + Saki | Mnet 261121 방송",
-          "views": 239489,
+          "views": 239516,
           "collab": false
         }
       ],
       "rank": 8,
       "share_tenths": 48,
-      "views_gained_last_hour": 3384
+      "views_gained_last_hour": 3762
     },
     {
       "artist": "IVE",
-      "views": 4868802,
+      "views": 4871458,
       "songs": 3,
       "videos": 3,
       "collabs": 0,
@@ -280,29 +280,29 @@
         {
           "id": "oRA3eTWh5Jk",
           "title": "[#2026MAMA] IVE - SNAKESKIN + BLACKHOLE + BANG BANG | Mnet 261121 방송",
-          "views": 3853300,
+          "views": 3854636,
           "collab": false
         },
         {
           "id": "Luov2TyDRKo",
           "title": "[#2026MAMA] IVE - BANG BANG | Mnet 261121 방송",
-          "views": 768075,
+          "views": 769347,
           "collab": false
         },
         {
           "id": "wX93GGEMwgI",
           "title": "[#2026MAMA] IVE - SNAKESKIN + BLACKHOLE | Mnet 261121 방송",
-          "views": 247427,
+          "views": 247475,
           "collab": false
         }
       ],
       "rank": 9,
       "share_tenths": 48,
-      "views_gained_last_hour": 11611
+      "views_gained_last_hour": 13522
     },
     {
       "artist": "Hearts2Hearts",
-      "views": 4499750,
+      "views": 4500530,
       "songs": 2,
       "videos": 3,
       "collabs": 0,
@@ -311,29 +311,29 @@
         {
           "id": "9KPXhIiRn2U",
           "title": "[#2026MAMA] Hearts2Hearts - ICONIC HEART (Korean Ver.) + RUDE! (MAMA Ver.) | Mnet 261120 방송",
-          "views": 3812762,
+          "views": 3813662,
           "collab": false
         },
         {
           "id": "i6bW_HTcYeM",
           "title": "[#2026MAMA] Hearts2Hearts - ICONIC HEART (Korean Ver.) | Mnet 261120 방송",
-          "views": 305337,
+          "views": 305180,
           "collab": false
         },
         {
           "id": "sLYoWIWTZ8U",
           "title": "[#2026MAMA] Hearts2Hearts - RUDE! (MAMA Ver.) | Mnet 261120 방송",
-          "views": 381651,
+          "views": 381688,
           "collab": false
         }
       ],
       "rank": 10,
       "share_tenths": 44,
-      "views_gained_last_hour": 4639
+      "views_gained_last_hour": 4835
     },
     {
       "artist": "NAYEON",
-      "views": 3640948,
+      "views": 3642407,
       "songs": 3,
       "videos": 3,
       "collabs": 0,
@@ -342,29 +342,29 @@
         {
           "id": "XlDMWVqYfqg",
           "title": "[#2026MAMA] 나연 (TWICE) - POP! (Intro) + BABY ANGEL + ABCD (MAMA Ver.) | Mnet 261121 방송",
-          "views": 3167550,
+          "views": 3167917,
           "collab": false
         },
         {
           "id": "1XFI-qTSt_c",
           "title": "[#2026MAMA] 나연 (TWICE) - POP! (Intro) + BABY ANGEL | Mnet 261121 방송",
-          "views": 339176,
+          "views": 340228,
           "collab": false
         },
         {
           "id": "MA3IESn9Dqo",
           "title": "[#2026MAMA] 나연 (TWICE) - ABCD (MAMA Ver.) | Mnet 261121 방송",
-          "views": 134222,
+          "views": 134262,
           "collab": false
         }
       ],
       "rank": 11,
       "share_tenths": 36,
-      "views_gained_last_hour": 6447
+      "views_gained_last_hour": 7790
     },
     {
       "artist": "TREASURE",
-      "views": 3542807,
+      "views": 3545613,
       "songs": 3,
       "videos": 4,
       "collabs": 0,
@@ -373,35 +373,35 @@
         {
           "id": "3D8IjUemw1c",
           "title": "[#2026MAMA] TREASURE (트레저) - IF I (MAMA Ver.) + FREE YØUR MIND + SHOCK (Band Ver.) | Mnet 261120 방송",
-          "views": 2043685,
+          "views": 2043970,
           "collab": false
         },
         {
           "id": "5jnLmnb7dZk",
           "title": "[#2026MAMA] TREASURE (트레저) - IF I (MAMA Ver.) | Mnet 261120 방송",
-          "views": 295569,
+          "views": 296809,
           "collab": false
         },
         {
           "id": "G0jizVgFNIM",
           "title": "[#2026MAMA] TREASURE (트레저) - FREE YØUR MIND + SHOCK (Band Ver.) | Mnet 261120 방송",
-          "views": 325924,
+          "views": 326943,
           "collab": false
         },
         {
           "id": "mYjA50Wy-Nc",
           "title": "[4K] [#2026MAMA] TREASURE (트레저) - IF I (MAMA Ver.) + FREE YØUR MIND + SHOCK (Band Ver.)",
-          "views": 877629,
+          "views": 877891,
           "collab": false
         }
       ],
       "rank": 12,
       "share_tenths": 35,
-      "views_gained_last_hour": 13269
+      "views_gained_last_hour": 15517
     },
     {
       "artist": "ALPHA DRIVE ONE",
-      "views": 3235215,
+      "views": 3236137,
       "songs": 3,
       "videos": 3,
       "collabs": 0,
@@ -410,128 +410,128 @@
         {
           "id": "TKwLRxhesnQ",
           "title": "[#2026MAMA] ALPHA DRIVE ONE - Diamond Hour + Raw Flame + BORN DIRE | Mnet 261120 방송",
-          "views": 1045342,
+          "views": 1045759,
           "collab": false
         },
         {
           "id": "mfzws4hBQ5Q",
           "title": "[#2026MAMA] ALPHA DRIVE ONE - Intro + Diamond Hour + Raw Flame | Mnet 261120 방송",
-          "views": 995720,
+          "views": 996202,
           "collab": false
         },
         {
           "id": "USErbT-TpMs",
           "title": "[#2026MAMA] ALPHA DRIVE ONE - BORN DIRE | Mnet 261120 방송",
-          "views": 1194153,
+          "views": 1194176,
           "collab": false
         }
       ],
       "rank": 13,
       "share_tenths": 32,
-      "views_gained_last_hour": 3395
+      "views_gained_last_hour": 4055
     },
     {
       "artist": "izna",
-      "views": 2610314,
+      "views": 2612525,
       "songs": 6,
       "videos": 3,
       "collabs": 3,
-      "collab_views": 2610314,
+      "collab_views": 2612525,
       "video_list": [
         {
           "id": "Zg8RGFW3sr0",
           "title": "[#2026MAMA] izna X KiiiKiii X 아이오아이 (나영, 유정, 전소미) - 'GIRLS NEVER STOP' | Mnet 261121 방송",
-          "views": 1525307,
+          "views": 1525534,
           "collab": true
         },
         {
           "id": "6E0VuaxUoQE",
           "title": "[#2026MAMA] izna X KiiiKiii - Bad Girl Good Girl + The Boys + 라비앙로즈(La Vie en Rose) | Mnet 261121 방송",
-          "views": 505753,
+          "views": 507024,
           "collab": true
         },
         {
           "id": "w3Tbt_CMvXs",
           "title": "[#2026MAMA] izna X KiiiKiii - 404 (New Era) (MAMA Ver.) + METRONOME (MAMA Ver.) | Mnet 261121 방송",
-          "views": 579254,
+          "views": 579967,
           "collab": true
         }
       ],
       "rank": 14,
       "share_tenths": 26,
-      "views_gained_last_hour": 10275
+      "views_gained_last_hour": 11925
     },
     {
       "artist": "PANIC",
-      "views": 2323295,
+      "views": 2324005,
       "songs": 2,
       "videos": 4,
       "collabs": 4,
-      "collab_views": 2323295,
+      "collab_views": 2324005,
       "video_list": [
         {
           "id": "FELp5S31uJU",
           "title": "[#2026MAMA] 패닉, 마틴, 성현 (CORTIS) - 왼손잡이 | Mnet 261120 방송",
-          "views": 1173035,
+          "views": 1173159,
           "collab": true
         },
         {
           "id": "BEOkuAZwfXg",
           "title": "[#2026MAMA] 패닉, 김태래, 우찬, 유하, WOODZ - 내 낡은 서랍 속의 바다 | Mnet 261120 방송",
-          "views": 216816,
+          "views": 217062,
           "collab": true
         },
         {
           "id": "fyBnlSRxySg",
           "title": "[#2026MAMA] 패닉 X 김태래 X 마틴, 성현 X 우찬 X 유하 X WOODZ - 내 낡은 서랍 속의 바다 + 왼손잡이 | Mnet 261120 방송",
-          "views": 763821,
+          "views": 763881,
           "collab": true
         },
         {
           "id": "BmmpLVVcpZ0",
           "title": "[4K] [#2026MAMA] 패닉 X 김태래 X 마틴, 성현 X 우찬 X 유하 X WOODZ - 내 낡은 서랍 속의 바다 + 왼손잡이",
-          "views": 169623,
+          "views": 169903,
           "collab": true
         }
       ],
       "rank": 15,
       "share_tenths": 23,
-      "views_gained_last_hour": 3451
+      "views_gained_last_hour": 4128
     },
     {
       "artist": "LNGSHOT X MODYSSEY X TUIDE",
-      "views": 2129070,
+      "views": 2129338,
       "songs": 5,
       "videos": 3,
       "collabs": 3,
-      "collab_views": 2129070,
+      "collab_views": 2129338,
       "video_list": [
         {
           "id": "2UitQkvkNqI",
           "title": "[#2026MAMA] LNGSHOT X MODYSSEY (모디세이) X TUIDE - ‘NEW STAR WARS’ | Mnet 261120 방송",
-          "views": 1318814,
+          "views": 1318936,
           "collab": true
         },
         {
           "id": "zWcqximR6T0",
           "title": "[#2026MAMA] LNGSHOT X MODYSSEY (모디세이) X TUIDE - That That (원곡 : 싸이 (PSY)) | Mnet 261120 방송",
-          "views": 463683,
+          "views": 463816,
           "collab": true
         },
         {
           "id": "0lJNbLrUecg",
           "title": "[#2026MAMA] LNGSHOTXMODYSSEYXTUIDE - Bananas(MAMA Ver.)+HOOK+타!+SUN KISS(MAMA Ver.) | Mnet 261120 방송",
-          "views": 346573,
+          "views": 346586,
           "collab": true
         }
       ],
       "rank": 16,
       "share_tenths": 21,
-      "views_gained_last_hour": 1099
+      "views_gained_last_hour": 1244
     },
     {
       "artist": "HWASA",
-      "views": 1795897,
+      "views": 1796321,
       "songs": 2,
       "videos": 1,
       "collabs": 0,
@@ -540,17 +540,17 @@
         {
           "id": "vvJIhvxkAjo",
           "title": "[#2026MAMA] 화사 (HWASA) - So Cute + Good Goodbye | Mnet 261121 방송",
-          "views": 1795897,
+          "views": 1796321,
           "collab": false
         }
       ],
       "rank": 17,
       "share_tenths": 18,
-      "views_gained_last_hour": 1634
+      "views_gained_last_hour": 1777
     },
     {
       "artist": "ALLDAY PROJECT",
-      "views": 1218921,
+      "views": 1219220,
       "songs": 1,
       "videos": 1,
       "collabs": 0,
@@ -559,36 +559,36 @@
         {
           "id": "_a3wgovmNc8",
           "title": "[#2026MAMA] ALLDAY PROJECT - CRASH (MAMA Ver.) | Mnet 261120 방송",
-          "views": 1218921,
+          "views": 1219220,
           "collab": false
         }
       ],
       "rank": 18,
       "share_tenths": 12,
-      "views_gained_last_hour": 1198
+      "views_gained_last_hour": 1363
     },
     {
       "artist": "I.O.I",
-      "views": 1177739,
+      "views": 1178579,
       "songs": 0,
       "videos": 1,
       "collabs": 1,
-      "collab_views": 1177739,
+      "collab_views": 1178579,
       "video_list": [
         {
           "id": "ZIgbTMs1eX0",
           "title": "[#2026MAMA] 아이오아이 (나영, 유정, 전소미) X izna X KiiiKiii - 갑자기 | Mnet 261121 방송",
-          "views": 1177739,
+          "views": 1178579,
           "collab": true
         }
       ],
       "rank": 19,
       "share_tenths": 12,
-      "views_gained_last_hour": 3895
+      "views_gained_last_hour": 4736
     },
     {
       "artist": "&TEAM",
-      "views": 1130951,
+      "views": 1132144,
       "songs": 1,
       "videos": 1,
       "collabs": 0,
@@ -597,17 +597,17 @@
         {
           "id": "RsEfO9HD1-A",
           "title": "[#2026MAMA] &TEAM - Good Boy (MAMA Ver.) | Mnet 261121 방송",
-          "views": 1130951,
+          "views": 1132144,
           "collab": false
         }
       ],
       "rank": 20,
       "share_tenths": 11,
-      "views_gained_last_hour": 5465
+      "views_gained_last_hour": 6461
     },
     {
       "artist": "NCT WISH",
-      "views": 1082999,
+      "views": 1084190,
       "songs": 2,
       "videos": 3,
       "collabs": 0,
@@ -616,29 +616,29 @@
         {
           "id": "f5zeVTLO9sA",
           "title": "[#2026MAMA] NCT WISH - Everglow + I SPY (MAMA Ver.) | Mnet 261120 방송",
-          "views": 686971,
+          "views": 687126,
           "collab": false
         },
         {
           "id": "NwgEZfm9VFs",
           "title": "[#2026MAMA] NCT WISH - I SPY (MAMA Ver.) | Mnet 261120 방송",
-          "views": 322888,
+          "views": 323947,
           "collab": false
         },
         {
           "id": "f0BiLdY8LDE",
           "title": "[#2026MAMA] NCT WISH - Everglow | Mnet 261120 방송",
-          "views": 73140,
+          "views": 73117,
           "collab": false
         }
       ],
       "rank": 21,
       "share_tenths": 11,
-      "views_gained_last_hour": 5892
+      "views_gained_last_hour": 6962
     },
     {
       "artist": "ZEROBASEONE",
-      "views": 1061334,
+      "views": 1071213,
       "songs": 4,
       "videos": 3,
       "collabs": 0,
@@ -647,29 +647,29 @@
         {
           "id": "Rf0sUnTXr34",
           "title": "[#2026MAMA] ZEROBASEONE (제로베이스원) - RUN (with 다이나믹 듀오) + UNDEAD + The Next Course | Mnet 261121 방송",
-          "views": 356546,
+          "views": 364332,
           "collab": false
         },
         {
           "id": "O6qTamopoMI",
           "title": "[#2026MAMA] ZEROBASEONE (제로베이스원) - TOP 5 | Mnet 261121 방송",
-          "views": 315329,
+          "views": 316907,
           "collab": false
         },
         {
           "id": "2_VEINOSqtE",
           "title": "[#2026MAMA] ZEROBASEONE (제로베이스원) - 'The Next Course' | Mnet 261121 방송",
-          "views": 389459,
+          "views": 389974,
           "collab": false
         }
       ],
       "rank": 22,
       "share_tenths": 10,
-      "views_gained_last_hour": 17453
+      "views_gained_last_hour": 21096
     },
     {
       "artist": "KO1KEYZ",
-      "views": 859378,
+      "views": 859648,
       "songs": 3,
       "videos": 3,
       "collabs": 0,
@@ -678,54 +678,54 @@
         {
           "id": "YIMaI1j6l-8",
           "title": "[#2026MAMA] KO1KEYZ - '우리는 지금 신세계로 간다 (僕らは今、新世界へ)' | Mnet 261121 방송",
-          "views": 482952,
+          "views": 483092,
           "collab": false
         },
         {
           "id": "7zAjKMijlWU",
           "title": "[#2026MAMA] KO1KEYZ - White Love (Korean ver.) | Mnet 261121 방송",
-          "views": 264514,
+          "views": 264617,
           "collab": false
         },
         {
           "id": "2c62JSYxXnA",
           "title": "[#2026MAMA] KO1KEYZ - 新世界(SHINSEKAI) + KO1KEYZ (Korean ver.) | Mnet 261121 방송",
-          "views": 111912,
+          "views": 111939,
           "collab": false
         }
       ],
       "rank": 23,
       "share_tenths": 8,
-      "views_gained_last_hour": 1068
+      "views_gained_last_hour": 1198
     },
     {
       "artist": "WOODZ",
-      "views": 841203,
+      "views": 841870,
       "songs": 1,
       "videos": 2,
       "collabs": 1,
-      "collab_views": 525589,
+      "collab_views": 525645,
       "video_list": [
         {
           "id": "b-ivUp5KmrU",
           "title": "[#2026MAMA] WOODZ - Come into my world! | Mnet 261121 방송",
-          "views": 315614,
+          "views": 316225,
           "collab": false
         },
         {
           "id": "dRMoSstqGqw",
           "title": "[#2026MAMA] WOODZ, 화사 (HWASA) - Come into my world! + So Cute + Good Goodbye | Mnet 261121 방송",
-          "views": 525589,
+          "views": 525645,
           "collab": true
         }
       ],
       "rank": 24,
       "share_tenths": 8,
-      "views_gained_last_hour": 3276
+      "views_gained_last_hour": 3962
     },
     {
       "artist": "INI",
-      "views": 412035,
+      "views": 412731,
       "songs": 2,
       "videos": 1,
       "collabs": 0,
@@ -734,17 +734,17 @@
         {
           "id": "7x1ANdAOjIY",
           "title": "[#2026MAMA] INI - You Know What To Do (MAMA Ver.) + All 4 U (MAMA Ver.) | Mnet 261120 방송",
-          "views": 412035,
+          "views": 412731,
           "collab": false
         }
       ],
       "rank": 25,
       "share_tenths": 4,
-      "views_gained_last_hour": 4087
+      "views_gained_last_hour": 4485
     },
     {
       "artist": "STREET WORLD FIGHTER",
-      "views": 214677,
+      "views": 214706,
       "songs": 1,
       "videos": 1,
       "collabs": 0,
@@ -753,17 +753,17 @@
         {
           "id": "7IzRrfKEfpw",
           "title": "[#2026MAMA] 스트릿 월드 파이터 : 디렉터스 워 - DOCKING COMPLETE | Mnet 261120 방송",
-          "views": 214677,
+          "views": 214706,
           "collab": false
         }
       ],
       "rank": 26,
       "share_tenths": 2,
-      "views_gained_last_hour": 67
+      "views_gained_last_hour": 99
     }
   ],
   "growth_available": true,
-  "growth_updated": "2026-11-29T08:00:44.323161Z",
-  "growth_updated_kst_text": "29 Nov at 17:00 KST",
-  "growth_checked_hour_kst": "2026-11-29 17"
+  "growth_updated": "2026-11-29T09:00:44.525350Z",
+  "growth_updated_kst_text": "29 Nov at 18:00 KST",
+  "growth_checked_hour_kst": "2026-11-29 18"
 }
