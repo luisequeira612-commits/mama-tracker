@@ -1,0 +1,13 @@
+{
+  "updated": null,
+  "timezone": "Asia/Seoul",
+  "scheduled_time": "00:00 KST",
+  "socials": [
+    {"id": "instagram", "name": "Instagram", "followers": null, "followers_gained_since_previous": null, "status": "permission_required", "last_attempt_at": null, "last_success_at": null, "source": null, "note": "No hay acceso oficial gratuito configurado para este perfil ajeno."},
+    {"id": "x", "name": "X", "followers": null, "followers_gained_since_previous": null, "status": "permission_required", "last_attempt_at": null, "last_success_at": null, "source": null, "note": "La consulta automatizada requiere acceso API autorizado; no se extrae la página."},
+    {"id": "tiktok", "name": "TikTok", "followers": null, "followers_gained_since_previous": null, "status": "permission_required", "last_attempt_at": null, "last_success_at": null, "source": null, "note": "La API oficial exige autorización del titular; no se automatiza scraping."},
+    {"id": "facebook", "name": "Facebook", "followers": null, "followers_gained_since_previous": null, "status": "permission_required", "last_attempt_at": null, "last_success_at": null, "source": null, "note": "El acceso a métricas públicas requiere permisos de Meta y revisión de la aplicación."},
+    {"id": "weibo", "name": "Weibo", "followers": null, "followers_gained_since_previous": null, "status": "permission_required", "last_attempt_at": null, "last_success_at": null, "source": null, "note": "La API de perfiles requiere OAuth y no garantiza datos de cuentas no autorizadas."},
+    {"id": "bilibili", "name": "Bilibili", "followers": null, "followers_gained_since_previous": null, "status": "unavailable", "last_attempt_at": null, "last_success_at": null, "source": "Bilibili public relation statistics endpoint", "note": "Pendiente de la primera consulta real desde GitHub Actions."}
+  ]
+}
