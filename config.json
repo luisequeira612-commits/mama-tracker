@@ -1,7 +1,13 @@
 {
-  "event": "MAMA 2026",
-  "day": "Day 1 + Day 2",
-  "elapsed_since_label": "Day 1",
-  "day1_start_kst": "2026-11-20T18:00:00+09:00",
-  "day2_start_kst": "2026-11-21T15:00:00+09:00"
+  "group": "YG NEXT MONSTER",
+  "channel_id": "UCoIxDbJxrYmARUNxHRsZuYw",
+  "channel_url": "https://www.youtube.com/@YG_NEXTMONSTER",
+  "socials": [
+    {"name": "Instagram", "url": "https://www.instagram.com/ygnextmonster_official/", "handle": "@ygnextmonster_official"},
+    {"name": "X", "url": "https://x.com/YG_NEXTMONSTER_", "handle": "@YG_NEXTMONSTER_"},
+    {"name": "TikTok", "url": "https://www.tiktok.com/@yg_nextmonster_tiktok", "handle": "@yg_nextmonster_tiktok"},
+    {"name": "Facebook", "url": "https://www.facebook.com/ygnextmonsterofficial", "handle": "YG NEXT MONSTER"},
+    {"name": "Weibo", "url": "https://weibo.com/u/8000745815", "handle": "YG_NEXTMONSTER"},
+    {"name": "Bilibili", "url": "https://space.bilibili.com/3546904969350041", "handle": "YG NEXT MONSTER"}
+  ]
 }
