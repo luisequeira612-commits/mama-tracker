@@ -247,7 +247,6 @@ def main():
         "views_gained_last_hour": hour_views,
         "subscribers_gained_last_day": daily_subscribers,
         "growth_available": hour_views is not None,
-        "socials": config.get("socials", []),
     }
     atomic_write(history, HISTORY)
     atomic_write(stats, OUTPUT)

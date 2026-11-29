@@ -1,52 +1,37 @@
 # YG NEXT MONSTER Tracker
 
-Tracker personal y gratuito para seguir el canal oficial de YouTube de YG NEXT MONSTER y sus redes sociales.
+Tracker personal y gratuito dedicado exclusivamente al canal oficial de YouTube de YG NEXT MONSTER.
 
 ## Qué incluye
 
 - Descubre automáticamente los vídeos públicos del canal oficial; no hay que copiar IDs manualmente.
 - Consulta vistas actuales, fecha de publicación y enlace de cada vídeo.
-- Actualiza los datos cada 15 minutos mediante Cloudflare Worker + GitHub Actions.
+- Actualiza los datos cada 15 minutos mediante el Cloudflare Worker + GitHub Actions existentes.
 - Calcula las vistas ganadas por vídeo y por el canal durante la última hora cuando existe una captura comparable.
 - Calcula el cambio de suscriptores de YouTube en las últimas 24 horas cuando ya existe historial suficiente.
-- Muestra enlaces a las redes oficiales del grupo.
+- Muestra suscriptores, vídeos públicos, reproducciones acumuladas, ranking y colección de vídeos.
 - GitHub Pages sirve el panel; no hay servidor ni base de datos.
 
-## Configuración
+## Canal oficial
 
-### YouTube Data API
+- Canal: [YG NEXT MONSTER](https://www.youtube.com/@YG_NEXTMONSTER)
+- ID: `UCoIxDbJxrYmARUNxHRsZuYw`
+
+El canal está configurado en `config.json`. El script obtiene la lista de subidas desde la playlist automática del canal, consulta estadísticas en lotes y guarda capturas históricas.
+
+## Actualización
+
+El Cloudflare Worker existente dispara el workflow `update.yml` cada 15 minutos. También se puede ejecutar manualmente desde **Actions → Update YG NEXT MONSTER stats → Run workflow**.
+
+El workflow ejecuta primero las pruebas. En eventos de Pull Request solo corre la suite de pruebas; no usa el secret ni publica estadísticas.
+
+## YouTube Data API
 
 El proyecto reutiliza el secret existente de GitHub Actions:
 
 `YT_API_KEY`
 
 No se debe copiar la clave a archivos, commits ni a la página pública. La API debe tener habilitada YouTube Data API v3.
-
-### Canal
-
-El canal oficial está configurado en `config.json`:
-
-- Canal: [YG NEXT MONSTER](https://www.youtube.com/@YG_NEXTMONSTER)
-- ID: `UCoIxDbJxrYmARUNxHRsZuYw`
-
-El script obtiene la lista de subidas desde la playlist automática del canal, consulta estadísticas en lotes y guarda una captura histórica.
-
-### Actualización
-
-El Cloudflare Worker existente dispara el workflow `update.yml` cada 15 minutos. También se puede ejecutar manualmente desde **Actions → Update YG NEXT MONSTER stats → Run workflow**.
-
-El workflow ejecuta primero las pruebas. En eventos de Pull Request solo corre la suite de pruebas; no usa el secret ni publica estadísticas.
-
-## Seguidores en otras redes
-
-La página enlaza los seis perfiles públicos configurados en `config.json`. Un workflow independiente intenta actualizar los contadores cada día a las **00:00 KST** (zona horaria `Asia/Seoul`); no modifica el Worker ni el workflow de YouTube, que conserva sus capturas cada 15 minutos.
-
-### Fuentes habilitadas
-
-- **Bilibili:** endpoint público de estadísticas de relaciones (`/x/relation/stat`), sin cookies ni inicio de sesión. Primera consulta real verificada desde GitHub Actions el 29 nov 2026: 5.143 seguidores; esta captura es la línea base, por lo que la variación diaria aparecerá después de la siguiente lectura válida. Si la plataforma rechaza una consulta futura, no se intenta sortear el bloqueo.
-- **Instagram, X, TikTok, Facebook y Weibo:** se muestran como pendientes hasta disponer de una vía oficial gratuita y autorizada para consultar esos perfiles. Las APIs oficiales requieren permisos, autorización del titular, revisión de aplicación u otros accesos que no están configurados en este proyecto.
-
-No se usan servicios de scraping de pago, proxies, sesiones ajenas, CAPTCHA ni métodos para eludir restricciones. Un fallo conserva el último contador válido y marca el dato como desactualizado; nunca lo convierte en cero. El historial guarda capturas verificadas y permite calcular el cambio entre días cuando haya dos lecturas válidas.
 
 ## Crecimiento
 

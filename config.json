@@ -1,13 +1,5 @@
 {
   "group": "YG NEXT MONSTER",
   "channel_id": "UCoIxDbJxrYmARUNxHRsZuYw",
-  "channel_url": "https://www.youtube.com/@YG_NEXTMONSTER",
-  "socials": [
-    {"name": "Instagram", "url": "https://www.instagram.com/ygnextmonster_official/", "handle": "@ygnextmonster_official"},
-    {"name": "X", "url": "https://x.com/YG_NEXTMONSTER_", "handle": "@YG_NEXTMONSTER_"},
-    {"name": "TikTok", "url": "https://www.tiktok.com/@yg_nextmonster_tiktok", "handle": "@yg_nextmonster_tiktok"},
-    {"name": "Facebook", "url": "https://www.facebook.com/ygnextmonsterofficial", "handle": "YG NEXT MONSTER"},
-    {"name": "Weibo", "url": "https://weibo.com/u/8000745815", "handle": "YG_NEXTMONSTER"},
-    {"name": "Bilibili", "url": "https://space.bilibili.com/3546904969350041", "handle": "YG NEXT MONSTER", "platform_id": "3546904969350041"}
-  ]
+  "channel_url": "https://www.youtube.com/@YG_NEXTMONSTER"
 }
