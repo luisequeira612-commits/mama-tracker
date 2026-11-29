@@ -39,9 +39,14 @@ El workflow ejecuta primero las pruebas. En eventos de Pull Request solo corre l
 
 ## Seguidores en otras redes
 
-La página enlaza los perfiles oficiales configurados en `config.json`: Instagram, X, TikTok, Facebook, Weibo y Bilibili.
+La página enlaza los seis perfiles públicos configurados en `config.json`. Un workflow independiente intenta actualizar los contadores cada día a las **00:00 KST** (zona horaria `Asia/Seoul`); no modifica el Worker ni el workflow de YouTube, que conserva sus capturas cada 15 minutos.
 
-Estas plataformas no ofrecen un endpoint público, estable y gratuito equivalente a YouTube Data API para consultar seguidores desde GitHub Actions. Por eso el panel no inventa cifras ni presenta estimaciones como datos oficiales. Los contadores externos se podrán incorporar si se encuentra una fuente pública verificable que permita consultarlos de forma estable.
+### Fuentes habilitadas
+
+- **Bilibili:** adaptador experimental basado en el endpoint público de estadísticas de relaciones (`/x/relation/stat`), sin cookies ni inicio de sesión. Si la plataforma rechaza la consulta, no se intenta sortear el bloqueo.
+- **Instagram, X, TikTok, Facebook y Weibo:** se muestran como pendientes hasta disponer de una vía oficial gratuita y autorizada para consultar esos perfiles. Las APIs oficiales requieren permisos, autorización del titular, revisión de aplicación u otros accesos que no están configurados en este proyecto.
+
+No se usan servicios de scraping de pago, proxies, sesiones ajenas, CAPTCHA ni métodos para eludir restricciones. Un fallo conserva el último contador válido y marca el dato como desactualizado; nunca lo convierte en cero. El historial guarda capturas verificadas y permite calcular el cambio entre días cuando haya dos lecturas válidas.
 
 ## Crecimiento
 
