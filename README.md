@@ -43,7 +43,7 @@ La página enlaza los seis perfiles públicos configurados en `config.json`. Un 
 
 ### Fuentes habilitadas
 
-- **Bilibili:** adaptador experimental basado en el endpoint público de estadísticas de relaciones (`/x/relation/stat`), sin cookies ni inicio de sesión. Si la plataforma rechaza la consulta, no se intenta sortear el bloqueo.
+- **Bilibili:** endpoint público de estadísticas de relaciones (`/x/relation/stat`), sin cookies ni inicio de sesión. Primera consulta real verificada desde GitHub Actions el 29 nov 2026: 5.143 seguidores; esta captura es la línea base, por lo que la variación diaria aparecerá después de la siguiente lectura válida. Si la plataforma rechaza una consulta futura, no se intenta sortear el bloqueo.
 - **Instagram, X, TikTok, Facebook y Weibo:** se muestran como pendientes hasta disponer de una vía oficial gratuita y autorizada para consultar esos perfiles. Las APIs oficiales requieren permisos, autorización del titular, revisión de aplicación u otros accesos que no están configurados en este proyecto.
 
 No se usan servicios de scraping de pago, proxies, sesiones ajenas, CAPTCHA ni métodos para eludir restricciones. Un fallo conserva el último contador válido y marca el dato como desactualizado; nunca lo convierte en cero. El historial guarda capturas verificadas y permite calcular el cambio entre días cuando haya dos lecturas válidas.
