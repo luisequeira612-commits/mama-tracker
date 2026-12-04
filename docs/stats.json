@@ -2,8 +2,8 @@
   "demo": false,
   "group": "YG NEXT MONSTER",
   "channel_url": "https://www.youtube.com/@YG_NEXTMONSTER",
-  "updated": "2026-12-04T00:31:36.905412Z",
-  "updated_kst_text": "04 Dec 2026 · 09:31 KST",
+  "updated": "2026-12-04T00:46:24.917363Z",
+  "updated_kst_text": "04 Dec 2026 · 09:46 KST",
   "channel": {
     "id": "UCoIxDbJxrYmARUNxHRsZuYw",
     "title": "YG NEXT MONSTER",
@@ -26,28 +26,28 @@
       "id": "2s_0njK7HZk",
       "title": "YG NEXT MONSTER | CHANYA - 'the grudge'",
       "published_at": "2025-06-15T15:00:09Z",
-      "views": 25645092,
+      "views": 25645101,
       "thumbnail": "https://i.ytimg.com/vi/2s_0njK7HZk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2s_0njK7HZk",
-      "views_gained_last_hour": 71
+      "views_gained_last_hour": 58
     },
     {
       "id": "yejwKiuZMpA",
       "title": "YG NEXT MONSTER | EVELLI - ‘Nosebleeds’",
       "published_at": "2025-05-27T15:00:08Z",
-      "views": 23818997,
+      "views": 23819026,
       "thumbnail": "https://i.ytimg.com/vi/yejwKiuZMpA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yejwKiuZMpA",
-      "views_gained_last_hour": 77
+      "views_gained_last_hour": 80
     },
     {
       "id": "ilwHit2aO0A",
       "title": "YG NEXT MONSTER | EVELLI & CHANYA Dance Performance",
       "published_at": "2025-06-20T15:00:07Z",
-      "views": 22399302,
+      "views": 22399349,
       "thumbnail": "https://i.ytimg.com/vi/ilwHit2aO0A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ilwHit2aO0A",
-      "views_gained_last_hour": 28
+      "views_gained_last_hour": 48
     },
     {
       "id": "JPdV4h4Ig3A",
@@ -56,10 +56,10 @@
       "views": 12167785,
       "thumbnail": "https://i.ytimg.com/vi/JPdV4h4Ig3A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JPdV4h4Ig3A",
-      "views_gained_last_hour": 9
+      "views_gained_last_hour": 0
     }
   ],
-  "total_video_views": 110964334,
+  "total_video_views": 110964419,
   "views_gained_last_hour": 185,
   "subscribers_gained_last_day": 0,
   "growth_available": true
