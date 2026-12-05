@@ -2,13 +2,13 @@
   "demo": false,
   "group": "YG NEXT MONSTER",
   "channel_url": "https://www.youtube.com/@YG_NEXTMONSTER",
-  "updated": "2026-12-05T04:15:57.329797Z",
-  "updated_kst_text": "05 Dec 2026 · 13:15 KST",
+  "updated": "2026-12-05T04:30:54.233260Z",
+  "updated_kst_text": "05 Dec 2026 · 13:30 KST",
   "channel": {
     "id": "UCoIxDbJxrYmARUNxHRsZuYw",
     "title": "YG NEXT MONSTER",
     "subscribers": 429000,
-    "total_views": 110973542,
+    "total_views": 110994011,
     "video_count": 5,
     "hidden_subscribers": false
   },
@@ -17,19 +17,19 @@
       "id": "s_R_ULZaYpk",
       "title": "YG NEXT MONSTER | KAYCI - ‘When We Were Young’",
       "published_at": "2026-04-30T03:00:00Z",
-      "views": 26940570,
+      "views": 26940655,
       "thumbnail": "https://i.ytimg.com/vi/s_R_ULZaYpk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s_R_ULZaYpk",
-      "views_gained_last_hour": 159
+      "views_gained_last_hour": 244
     },
     {
       "id": "2s_0njK7HZk",
       "title": "YG NEXT MONSTER | CHANYA - 'the grudge'",
       "published_at": "2025-06-15T15:00:09Z",
-      "views": 25649692,
+      "views": 25649753,
       "thumbnail": "https://i.ytimg.com/vi/2s_0njK7HZk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2s_0njK7HZk",
-      "views_gained_last_hour": 124
+      "views_gained_last_hour": 177
     },
     {
       "id": "yejwKiuZMpA",
@@ -44,23 +44,23 @@
       "id": "ilwHit2aO0A",
       "title": "YG NEXT MONSTER | EVELLI & CHANYA Dance Performance",
       "published_at": "2025-06-20T15:00:07Z",
-      "views": 22411202,
+      "views": 22411272,
       "thumbnail": "https://i.ytimg.com/vi/ilwHit2aO0A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ilwHit2aO0A",
-      "views_gained_last_hour": 279
+      "views_gained_last_hour": 336
     },
     {
       "id": "JPdV4h4Ig3A",
       "title": "YG NEXT MONSTER | EVELLI Dance Performance",
       "published_at": "2025-06-10T15:00:05Z",
-      "views": 12173090,
+      "views": 12173141,
       "thumbnail": "https://i.ytimg.com/vi/JPdV4h4Ig3A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JPdV4h4Ig3A",
-      "views_gained_last_hour": 136
+      "views_gained_last_hour": 177
     }
   ],
-  "total_video_views": 110996861,
-  "views_gained_last_hour": 697,
+  "total_video_views": 110997128,
+  "views_gained_last_hour": 933,
   "subscribers_gained_last_day": 0,
   "growth_available": true
 }
