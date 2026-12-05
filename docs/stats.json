@@ -2,8 +2,8 @@
   "demo": false,
   "group": "YG NEXT MONSTER",
   "channel_url": "https://www.youtube.com/@YG_NEXTMONSTER",
-  "updated": "2026-12-05T03:15:53.016588Z",
-  "updated_kst_text": "05 Dec 2026 · 12:15 KST",
+  "updated": "2026-12-05T03:30:51.732470Z",
+  "updated_kst_text": "05 Dec 2026 · 12:30 KST",
   "channel": {
     "id": "UCoIxDbJxrYmARUNxHRsZuYw",
     "title": "YG NEXT MONSTER",
@@ -20,16 +20,16 @@
       "views": 26940411,
       "thumbnail": "https://i.ytimg.com/vi/s_R_ULZaYpk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s_R_ULZaYpk",
-      "views_gained_last_hour": 100
+      "views_gained_last_hour": 81
     },
     {
       "id": "2s_0njK7HZk",
       "title": "YG NEXT MONSTER | CHANYA - 'the grudge'",
       "published_at": "2025-06-15T15:00:09Z",
-      "views": 25649568,
+      "views": 25649576,
       "thumbnail": "https://i.ytimg.com/vi/2s_0njK7HZk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2s_0njK7HZk",
-      "views_gained_last_hour": 65
+      "views_gained_last_hour": 48
     },
     {
       "id": "yejwKiuZMpA",
@@ -38,29 +38,29 @@
       "views": 23822307,
       "thumbnail": "https://i.ytimg.com/vi/yejwKiuZMpA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yejwKiuZMpA",
-      "views_gained_last_hour": 33
+      "views_gained_last_hour": 21
     },
     {
       "id": "ilwHit2aO0A",
       "title": "YG NEXT MONSTER | EVELLI & CHANYA Dance Performance",
       "published_at": "2025-06-20T15:00:07Z",
-      "views": 22410923,
+      "views": 22410936,
       "thumbnail": "https://i.ytimg.com/vi/ilwHit2aO0A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ilwHit2aO0A",
-      "views_gained_last_hour": 172
+      "views_gained_last_hour": 140
     },
     {
       "id": "JPdV4h4Ig3A",
       "title": "YG NEXT MONSTER | EVELLI Dance Performance",
       "published_at": "2025-06-10T15:00:05Z",
-      "views": 12172954,
+      "views": 12172964,
       "thumbnail": "https://i.ytimg.com/vi/JPdV4h4Ig3A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JPdV4h4Ig3A",
-      "views_gained_last_hour": 91
+      "views_gained_last_hour": 76
     }
   ],
-  "total_video_views": 110996163,
-  "views_gained_last_hour": 461,
+  "total_video_views": 110996194,
+  "views_gained_last_hour": 366,
   "subscribers_gained_last_day": 0,
   "growth_available": true
 }
